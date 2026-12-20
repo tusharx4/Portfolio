@@ -8,17 +8,17 @@
 export const profile = {
   firstName: "Tushar",
   lastName: "Sheikh",
-  title: "Customer Support Specialist",
-  kicker: "Digital Content Creator · AI & Developer Tools",
+  title: "Content · Community · Products",
+  kicker: "Community Manager · AI & Developer Tools",
   tagline:
-    "Adaptable, fast-learning tech professional — supporting 400+ students, managing Web3 communities, and building a 2.2k+ audience with AI-powered content.",
+    "Adaptable, fast-learning tech professional — creating Web3 content, managing communities, and building real products, with 400+ students supported along the way.",
   location: "Sirajganj, Bangladesh",
   email: "ariyantushar37@gmail.com",
-  phone: "+880186159908",
+  phone: "+8801861599008",
   website: "github.com/tusharx3",
-  availability: "Open to support, community & content roles — remote friendly",
+  availability: "Open to community, content & support roles — remote friendly",
   resumeUrl: "Tushar_Sheikh_CV.pdf",
-  photoCaption: "Support · community · content — powered by modern AI tools",
+  photoCaption: "Content · community · products — powered by modern AI tools",
 };
 
 export const socials = [
@@ -52,7 +52,7 @@ export const marquee = [
 
 export const about = {
   bio: [
-    "I'm an adaptable and fast-learning tech professional with hands-on experience in high-volume customer support, remote team collaboration, and digital content creation. Currently pursuing a B.Sc. in Zoology while maintaining a strong presence in digital communities and tech platforms — with a proven track record of supporting 400+ active students, managing large Discord communities, and building a 2.2k+ organic audience on X.",
+    "I'm an adaptable and fast-learning tech professional focused on Web3 content, community management and building products. My background includes high-volume customer support — 400+ active students supported at Shikkha IT (Apr–Nov 2026) — alongside managing large Discord communities and building a 2.2k+ organic audience on X, while pursuing a B.Sc. in Zoology.",
     "My edge is combining modern AI platforms — ChatGPT, Gemini, Claude and Grok — with developer tools and graphics software to optimize operations and deliver impactful visual campaigns. I've contributed to promotional work for leading global Web3 projects and earned elite community distinctions like Super OG roles through strategic engagement and quality contribution.",
   ],
   achievements: [
@@ -176,15 +176,14 @@ export const experience: Job[] = [
     company: "Shikkha IT Limited",
     role: "Customer Support Executive",
     location: "Bangladesh",
-    period: "Present",
-    start: "now",
-    current: true,
+    period: "Apr 2026 – Nov 2026",
+    start: "Apr 2026",
     type: "Full-time",
     summary:
       "Front-line technical support and onboarding for an educational IT platform serving hundreds of active students.",
     bullets: [
-      "Managing technical support and onboarding operations for 400+ active students with high satisfaction rates.",
-      "Resolving platform inquiries efficiently and serving as a key liaison between users and internal development teams.",
+      "Managed technical support and onboarding operations for 400+ active students with high satisfaction rates.",
+      "Resolved platform inquiries efficiently and served as a key liaison between users and internal development teams.",
     ],
     stack: ["Technical Support", "Onboarding", "Documentation", "MS Office"],
     highlight: "400+ active students supported with high satisfaction rates",
@@ -286,7 +285,7 @@ export const projects: Project[] = [
   {
     name: "400+ students onboarded",
     kind: "Highlight · Customer support",
-    year: "present",
+    year: "2026",
     blurb:
       "Technical support and onboarding operations at Shikkha IT — resolving inquiries fast and keeping satisfaction high.",
     detail: "The key liaison between users and internal development teams, turning feedback into fixes.",
@@ -319,6 +318,40 @@ export const projects: Project[] = [
   },
 ];
 
+
+/** Built products — separate projects, each with its own store/admin. */
+export const builtProjects = [
+  {
+    name: "BlissBox",
+    kind: "E-commerce · Cosmetics, jewellery & gifts",
+    blurb:
+      "Online cosmetics, jewellery and gift shop with a customer storefront and a separate owner admin for products, orders and stock.",
+    detail: "Cash-on-delivery checkout, product options and colour variants, discounts and flash sales — managed from the admin.",
+    tech: ["Customer Store", "Owner Admin", "COD Orders"],
+    live: "https://blissbox-shop.vercel.app",
+    accent: "red" as const,
+  },
+  {
+    name: "Glow by Nusu",
+    kind: "E-commerce · Jewellery & cosmetics",
+    blurb:
+      "A separate jewellery and cosmetics store with its own customer site and admin — catalogue, orders, discounts and flash sales.",
+    detail: "Cash-on-delivery checkout with website order tracking by order number and phone.",
+    tech: ["Customer Store", "Admin", "Order Tracking"],
+    live: "https://www.glowbynusu.com",
+    accent: "yellow" as const,
+  },
+  {
+    name: "Velora",
+    kind: "Web app · Online shopping platform",
+    blurb: "Velora Online Shopping Platform, built with TypeScript.",
+    detail: "A shopping platform project from my GitHub — browse the live site or the source code.",
+    tech: ["TypeScript", "Web App"],
+    live: "https://velora-five-psi.vercel.app",
+    accent: "blue" as const,
+  },
+];
+
 export const education = [
   {
     degree: "B.Sc. in Zoology — 3rd Year (Ongoing)",
@@ -326,7 +359,7 @@ export const education = [
     period: "Ongoing",
     score: "3rd Year",
     detail:
-      "Pursuing an undergraduate science degree while running support, community and content work in parallel — proof of the time management on this page.",
+      "Pursuing an undergraduate science degree while running community, content and product work in parallel — proof of the time management on this page.",
     tags: ["In Progress", "3rd Year", "Science"],
   },
   {
@@ -351,8 +384,8 @@ export const certifications = [
   {
     name: "Course on Artificial Intelligence (AI) Tools",
     issuer: "Department of Youth Development (যুব উন্নয়ন অধিদপ্তর)",
-    year: "Ongoing",
-    id: "in progress",
+    year: "Completed · 30 Sep 2026",
+    id: "completed",
   },
   { name: "AI Platforms — ChatGPT · Gemini · Claude · Grok", issuer: "Applied daily", year: "Now", id: "advanced" },
   { name: "MS Word · Excel · PowerPoint", issuer: "Applied on the job", year: "Now", id: "proficient" },
@@ -417,6 +450,8 @@ export const navLinks = [
   { id: "about", label: "About" },
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },
+  { id: "built", label: "Projects" },
+  { id: "work", label: "Work" },
   { id: "projects", label: "Highlights" },
   { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },

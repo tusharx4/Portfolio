@@ -18,15 +18,15 @@ export default function Education() {
     >
       <SectionShell>
         <SectionHeader
-          index="05 / 06"
+          index="07 / 08"
           kicker="Education & certifications"
           tone="blue"
           title={
             <>
-              Academics, plus an <span className="text-gblue">AI toolbelt</span> in progress.
+              Academics, plus a completed <span className="text-gblue">AI toolbelt</span>.
             </>
           }
-          lead="A strong academic record — including a perfect SSC GPA — alongside an ongoing government course on Artificial Intelligence tools."
+          lead="A strong academic record — including a perfect SSC GPA — alongside a government course on Artificial Intelligence tools, completed 30 September 2026."
         />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-12">

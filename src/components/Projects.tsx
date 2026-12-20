@@ -75,7 +75,7 @@ export default function Projects() {
     >
       <SectionShell>
         <SectionHeader
-          index="04 / 06"
+          index="06 / 08"
           kicker="Highlights & impact"
           tone="green"
           title={

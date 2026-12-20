@@ -84,7 +84,7 @@ export default function Contact() {
     >
       <SectionShell>
         <SectionHeader
-          index="06 / 06"
+          index="08 / 08"
           kicker="Contact"
           tone="green"
           title={
@@ -92,7 +92,7 @@ export default function Contact() {
               Let's <span className="text-ggreen">work together</span>.
             </>
           }
-          lead="Reach out by email, phone or DM — support roles, community management, content work or AI workflows. References available upon request."
+          lead="Reach out by email, phone or DM — community management, content work, support roles or AI workflows. References available upon request."
         />
 
         <div className="glass spot mt-14 overflow-hidden rounded-[34px] p-2 sm:p-3">

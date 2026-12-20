@@ -13,12 +13,12 @@ export default function About() {
     <section ref={(node) => { reveal.current = node; spot.current = node; }} id="about" className="relative py-24 sm:py-32">
       <SectionShell>
         <SectionHeader
-          index="01 / 06"
+          index="01 / 08"
           kicker="Profile & record"
           tone="blue"
           title={
             <>
-              Support by day, <span className="text-gblue">communities and content</span>
+              Content and communities, <span className="text-gblue">products that ship</span>
               <br className="hidden sm:block" /> around the clock.
             </>
           }

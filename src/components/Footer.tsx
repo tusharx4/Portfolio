@@ -25,7 +25,7 @@ export default function Footer({ lenis }: { lenis: React.RefObject<Lenis | null>
                 <span className="text-gblue">.</span>
               </p>
               <p className="mt-3 max-w-md text-[0.95rem] leading-relaxed text-ink-soft">
-                {profile.title} · {profile.location} — support, community and content, powered by modern AI tools
+                {profile.title} · {profile.location} — content, community and products, powered by modern AI tools
                 and an audience built the organic way.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-2">
@@ -111,7 +111,7 @@ export default function Footer({ lenis }: { lenis: React.RefObject<Lenis | null>
         </div>
 
         <p className="mt-4 text-center font-mono text-[10px] uppercase tracking-[0.14em] text-gray-400">
-          Portrait: cottonbro studio / Pexels · built as a single-page React app
+          Built as a single-page React app
         </p>
       </div>
     </footer>

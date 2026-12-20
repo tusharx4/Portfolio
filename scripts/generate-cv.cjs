@@ -66,10 +66,10 @@ doc.y = 52;
 doc.fillColor(INK).font("Helvetica-Bold").fontSize(27).text("TUSHAR SHEIKH", x0, doc.y, { characterSpacing: 1 });
 doc.moveDown(0.15);
 doc.fillColor(BLUE).font("Helvetica-Bold").fontSize(11)
-  .text("Customer Support Specialist  |  Digital Content Creator  |  AI & Developer Tools Specialist", x0);
+  .text("Content  |  Community  |  Products  |  AI & Developer Tools", x0);
 doc.moveDown(0.5);
 doc.fillColor(SOFT).font("Helvetica").fontSize(9)
-  .text("Sirajganj, Bangladesh   •   ariyantushar37@gmail.com   •   +880186159908", x0);
+  .text("Sirajganj, Bangladesh   •   ariyantushar37@gmail.com   •   +8801861599008", x0);
 doc.moveDown(0.2);
 doc.fillColor(SOFT).fontSize(9)
   .text("GitHub: github.com/tusharx3   •   X: x.com/tushar_087 (2.2k+ audience)   •   IG: ariyan_tushar_007", x0);
@@ -86,7 +86,7 @@ doc.fillColor(INK).font("Helvetica").fontSize(9.5).text(
 /* ───── experience ───── */
 sectionTitle("Work Experience", RED);
 
-roleHeader("Customer Support Executive", "Shikkha IT Limited", "PRESENT", BLUE);
+roleHeader("Customer Support Executive", "Shikkha IT Limited", "APR 2026 – NOV 2026", BLUE);
 bullet("Managing technical support and onboarding operations for 400+ active students with high satisfaction rates.");
 bullet("Resolving platform inquiries efficiently and serving as a key liaison between users and internal development teams.");
 doc.moveDown(0.35);
@@ -118,7 +118,7 @@ roleHeader("Higher Secondary Certificate (HSC) — GPA 4.75 / 5.00", "Islamia Go
 doc.moveDown(0.15);
 roleHeader("Secondary School Certificate (SSC) — GPA 5.00 / 5.00", "B. L. Govt. High School  |  Rajshahi Board", "2020", YELLOW);
 doc.moveDown(0.15);
-roleHeader("Course on Artificial Intelligence (AI) Tools", "Department of Youth Development", "ONGOING", GREEN);
+roleHeader("Course on Artificial Intelligence (AI) Tools", "Department of Youth Development", "COMPLETED 30 SEP 2026", GREEN);
 
 /* ───── languages ───── */
 sectionTitle("Languages", BLUE);

@@ -4,13 +4,11 @@ import { ArrowDown, BadgeCheck, Download, Mail, MapPin } from "lucide-react";
 import { heroStats, profile, socials } from "@/data/cv";
 import { GhostButton, PrimaryButton, BrandIcon } from "@/components/ui";
 import { useCountUp } from "@/lib/motion";
+import portraitPhoto from "@/assets/portrait.jpg";
 
-/** Tushar's exact photo, hosted on his Google Drive (public). */
-const PHOTO = "https://lh3.googleusercontent.com/d/1BR-AMzTjilloYpqcJL7rneJuJVaDNr0W=w1200";
-const PHOTO_FALLBACKS = [
-  "https://drive.google.com/thumbnail?id=1BR-AMzTjilloYpqcJL7rneJuJVaDNr0W&sz=w1200",
-  "images/portrait.jpg",
-];
+/** Tushar's exact photo, embedded locally so it never depends on an external link. */
+const PHOTO = portraitPhoto;
+const PHOTO_FALLBACKS: string[] = [];
 
 /* ── scramble-decode text ── */
 const GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ/\\<>{}[]#*+—";
@@ -213,7 +211,7 @@ export default function Hero() {
             {/* terminal card */}
             <div className="hero-card glass mt-4 rounded-[22px] p-4 font-mono text-[11.5px] leading-relaxed text-ink-soft">
               <p>
-                <span className="text-ggreen">$</span> role --support --create --moderate
+                <span className="text-ggreen">$</span> role --create --moderate --build
               </p>
               <p className="mt-1 text-ink">
                 → 400+ students · 2.2k audience <span className="text-gray-400">/</span> AI-powered workflows

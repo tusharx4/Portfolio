@@ -7,6 +7,8 @@ import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
+import BuiltProjects from "@/components/BuiltProjects";
+import WorkSamples from "@/components/WorkSamples";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -72,6 +74,8 @@ export default function App() {
         <About />
         <Skills />
         <Experience />
+        <BuiltProjects />
+        <WorkSamples />
         <Projects />
         <Education />
         <Contact />

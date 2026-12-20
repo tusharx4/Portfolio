@@ -1,16 +1,12 @@
-import { useLayoutEffect } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Check, Sparkles } from "lucide-react";
 import { skillGroups } from "@/data/cv";
 import { Eyebrow, NamedIcon, SectionHeader, SectionShell, Tag } from "@/components/ui";
 import { useSectionReveal, useSpotlight, TONE, TONE_RGB } from "@/lib/motion";
 
-gsap.registerPlugin(ScrollTrigger);
 
 const SNAPSHOT = [
   { label: "Current study", value: "B.Sc. in Zoology — 3rd year" },
-  { label: "Current role", value: "Customer Support Executive · Shikkha IT" },
+  { label: "Current focus", value: "Web3 content · community · products" },
   { label: "AI stack", value: "ChatGPT · Gemini · Claude · Grok" },
   { label: "Languages", value: "Bengali · English · Hindi" },
 ];
@@ -19,41 +15,6 @@ export default function Skills() {
   const reveal = useSectionReveal<HTMLElement>(0.1);
   const spot = useSpotlight<HTMLElement>(3);
 
-  useLayoutEffect(() => {
-    const bars = Array.from(document.querySelectorAll<HTMLElement>("[data-bar]"));
-    if (!bars.length) return;
-    const ctx = gsap.context(() => {
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        bars.forEach((b) => (b.style.transform = `scaleX(${Number(b.dataset.level) / 100})`));
-        return;
-      }
-      bars.forEach((bar) => {
-        const level = Number(bar.dataset.level) / 100;
-        gsap.fromTo(
-          bar,
-          { scaleX: 0 },
-          {
-            scaleX: level,
-            duration: 1.5,
-            ease: "power4.out",
-            scrollTrigger: { trigger: bar.closest("[data-card]"), start: "top 82%" },
-          },
-        );
-        const pct = bar.querySelector("[data-pct]");
-        if (pct) {
-          const o = { v: 0 };
-          gsap.to(o, {
-            v: level * 100,
-            duration: 1.5,
-            ease: "power4.out",
-            onUpdate: () => (pct.textContent = `${Math.round(o.v)}`),
-            scrollTrigger: { trigger: bar.closest("[data-card]"), start: "top 82%" },
-          });
-        }
-      });
-    });
-    return () => ctx.revert();
-  }, []);
 
   return (
     <section
@@ -66,7 +27,7 @@ export default function Skills() {
     >
       <SectionShell>
         <SectionHeader
-          index="02 / 06"
+          index="02 / 08"
           kicker="Skills & tool stack"
           tone="red"
           title={
@@ -75,7 +36,7 @@ export default function Skills() {
               <br className="hidden md:block" /> and human support.
             </>
           }
-          lead="AI & prompt engineering · design & visual branding · developer tools · client care — the four groups I work in every day, honestly rated."
+          lead="AI & prompt engineering · design & visual branding · developer tools · client care — the four groups I work in every day."
         />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-2">
@@ -108,33 +69,19 @@ export default function Skills() {
                 </div>
               </header>
 
-              <ul className="relative mt-7 space-y-4">
+              <ul className="relative mt-7 flex flex-wrap gap-2">
                 {g.skills.map((s) => (
-                  <li key={s.name} className="group/row">
-                    <div className="flex items-baseline gap-3">
-                      <span className="text-[0.95rem] font-semibold text-ink transition-all duration-300 group-hover/row:translate-x-1 group-hover/row:text-[rgb(var(--tint))]">
-                        {s.name}
-                      </span>
+                  <li key={s.name}>
+                    <span
+                      className="inline-flex items-center gap-2 rounded-full border border-gray-200/80 bg-white/70 px-3.5 py-2 text-[0.9rem] font-semibold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-[rgb(var(--tint))]"
+                    >
+                      {s.name}
                       {s.badge && (
-                        <span className="rounded-full border border-gray-200/80 bg-white/70 px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.12em] text-ink-soft">
+                        <span className="rounded-full bg-[rgb(var(--tint)/0.12)] px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.12em] text-ink-soft">
                           {s.badge}
                         </span>
                       )}
-                      <span className="ml-auto font-mono text-[11px] text-ink-soft">
-                        <span data-pct>{s.level}</span>%
-                      </span>
-                    </div>
-                    <div className="mt-2 h-[6px] overflow-hidden rounded-full bg-gray-200/80">
-                      <div
-                        data-bar
-                        data-level={s.level}
-                        className="h-full origin-left rounded-full"
-                        style={{
-                          background: `linear-gradient(90deg, rgb(${TONE_RGB[g.tone]} / .55), ${TONE[g.tone]})`,
-                          boxShadow: `0 0 12px rgb(${TONE_RGB[g.tone]} / .5)`,
-                        }}
-                      />
-                    </div>
+                    </span>
                   </li>
                 ))}
               </ul>

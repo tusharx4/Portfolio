@@ -61,7 +61,7 @@ export default function Experience() {
     >
       <SectionShell>
         <SectionHeader
-          index="03 / 06"
+          index="03 / 08"
           kicker="Work experience"
           tone="yellow"
           title={
@@ -69,7 +69,7 @@ export default function Experience() {
               Three tracks, running <span className="text-gyellow">in parallel</span>.
             </>
           }
-          lead="Customer support at Shikkha IT, community leadership across Discord, and content creation in the Web3 ecosystem. Click a card to expand the details."
+          lead="Customer support at Shikkha IT (Apr–Nov 2026), community leadership across Discord, and content creation in the Web3 ecosystem. Click a card to expand the details."
         />
 
         <div className="relative mt-16">
@@ -206,7 +206,7 @@ export default function Experience() {
         </div>
 
         <p data-reveal className="mt-8 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-soft">
-          Currently at {experience[0].company} · click a card to expand the details
+          Click a card to expand the details
         </p>
       </SectionShell>
     </section>
